@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <div class="logo">
+                <h1>Bella Vista</h1>
+                <span class="tag-line">Authentic Italian Cuisien</span>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- home section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to Bella Vista</h2>
+                <p><i>Experience the authentic taste of Italy in the heart of the city</i></p>
+                <div class="hero-btns">
+                    <a href="#menu" class="hero-btn hero-primary-btn">View Menu</a>
+                    <a href="#contact" class="hero-btn hero-secondary-btn">Make Reservation</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- menu section -->
+        <section class="menu" id="menu">
+            <div class="menu-container" data-aos="fade-up" data-aos-delay="200">
+                <h2 class="section-title">Our Menu</h2>
+                <p>Discover our carefully crafted Dishes</p>
+                <div class="menu-catagories">
+                    <!-- rendered from js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- about section -->
+        <section id="about" class="about">
+            <div class="about-container" data-aos="fade-up" data-aos-delay="200">
+                <h2 class="section-title">About Bella Vista</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>About</h3>
+                        <p>At Bella Vista, we bring the warmth of Italian hospitality to every table. Our chefs craft each dish with fresh, authentic ingredients, blending tradition with a modern touch. From crisp bruschetta to indulgent desserts, every bite is designed to delight and create lasting memories.<br><br>
+    
+                        <p>We believe dining is more than food — it’s about connection, comfort, and celebration. Whether you’re here for a casual meal or a special occasion, Bella Vista offers an inviting atmosphere, attentive service, and flavors that make you feel at home.
+                        </p>
+                    </div>
+                    <div class="about-img">
+                        <img src="https://i.ibb.co/ybyhR12/Carte-cadeau-The-Fork.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact" class="contact">
+            <div class="contact-container" data-aos="fade-up" data-aos-delay="200">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact">
+                    <!-- contact info -->
+                    <div class="contact-info">
+                    <h3>Get in Touch</h3>
+
+                    <div class="contact-item">
+                        <strong>Address:</strong>
+                        <p>Alair,Mahabubabad,506101</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Phone:</strong>
+                        <p>7207015138</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email:</strong>
+                        <p>vinaykavati13@gmail.com</p>
+                    </div>
+                </div>
+
+                <!-- make a reservationL -->
+                <div class="reservation">
+                    <h3>Make a Reservation</h3>
+                    <form action="">
+                        <div class="form-item">
+                            <label for="name">Full Name:</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-item">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-item">
+                            <label for="phone">Phone:</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        <div class="form-item">
+                            <label for="date">Reservation Date:</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-item">
+                            <label for="time">Time:</label>
+                            <select id="time" required>
+                                <option value="">Select Time</option>
+                                <option value="9">9:00am-11:00am</option>
+                                <option value="11">11:00am-1:00pm</option>
+                                <option value="2">2:00pm-4:00pm</option>
+                                <option value="5">5:00pm-7:00pm</option>
+                                <option value="8">8:00pm-10:00pm</option>
+                            </select>
+                        </div>
+                        <div class="form-item">
+                            <label for="guests">Number of Guests:</label>
+                            <select id="guests" required>
+                                <option value="">Guests</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                            </select>
+                        </div>
+                        <div class="form-item">
+                            <label for="request">Special Requests:</label>
+                            <textarea id="request" rows="4" placeholder="Any special deitary requirements or reqests..."></textarea>
+                        </div>
+                        <div class="form-item">
+                            <input class="submit-reservation" type="submit" value="Submit Reservation">
+                        </div>
+                    </form>
+                </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- footer section -->
+         <section id="footer" class="footer">
+            <div class="footer-container">              
+                <div class="footer-content">
+
+                    <div class="footer-info">
+                        <h3>Bella Vista</h3>
+                        <p>Authentic Italian Cuisien in the heart of the city.</p>
+                        <p>Experience the taste of Italy with every bite.</p>
+                    </div>
+
+                    <div class="footer-info">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-info">
+                        <h4>Opening Hours</h4>
+                        <p>Monday-Thursday: 11:00 AM - 10:00 PM</p>
+                        <p>Friday-Saturday: 11:00 AM - 11:00 PM</p>
+                        <p>Sunday: 9:00 AM - 11:00 PM</p>
+                    </div>
+
+                    <div class="footer-info">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/venkatesh.poojari.9256" target="_blank">Facebook</a>
+                            <a href="https://www.instagram.com/mr_yadav_06____?igsh=MTRrdjF5aXZxNzFkZA==" target="_blank">Instagram</a>
+                            <a href="https://www.linkedin.com/in/vinay-kavati-42b8a7394/" target="_blank">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+                <p class="copy-right">&copy; 2026 Bella Vista Restaurant.All rights reserved.</p>
+            </div>
+         </section>
+
+    </main>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <!-- my custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
